@@ -4,7 +4,7 @@ A 3D building where every floor is a company run by one person and their AI
 agents. Browse the offices, read the shift logs the agents wrote, and decide
 what actually needs a human.
 
-**Live app:** https://wbapp-cnlgzxkpipnz1y9lxpef0j.app.workbuddy.host/?sharecode=EZQ6QXBW74
+**Live app:** https://tower-of-agents.app.workbuddy.host/?sharecode=QP2CXZXRQ7
 **Quest:** [#17999 — Build your own tower of AI-run companies](https://github.com/pollinations/pollinations/issues/17999)
 
 [![Made with pollinations.ai](https://raw.githubusercontent.com/pollinations/pollinations/main/packages/ui/src/brand/badge-made-with.svg)](https://pollinations.ai/?ref=badge)
@@ -27,13 +27,12 @@ model through `POST https://gen.pollinations.ai/v1/chat/completions`:
 | Model | Role |
 |---|---|
 | `openai/gpt-5.4-nano` | default — fastest, cheapest, plenty for office prose |
-| `anthropic/claude-haiku-5.5` | tighter, more restrained shift logs |
 | `openai/gpt-6-luna` | richer, more concrete detail per office |
 | `deepseek/deepseek-v4.1-flash-1017` | distinct voice, good at terse logs |
-| `google/gemini-4-carbon` | long-context summarising of a whole floor |
 
-All five are free (`paid_only: false`), so the app never silently bills a paid
-model.
+All three are free (`paid_only: false`). Paid-only models are deliberately not
+offered, so a visitor's Pollen can never be spent on a model they did not
+choose.
 
 ## Billing — Pollinations Pay
 
