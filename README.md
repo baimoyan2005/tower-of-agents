@@ -30,9 +30,32 @@ model through `POST https://gen.pollinations.ai/v1/chat/completions`:
 | `openai/gpt-6-luna` | richer, more concrete detail per office |
 | `deepseek/deepseek-v4.1-flash-1017` | distinct voice, good at terse logs |
 
-All three are free (`paid_only: false`). Paid-only models are deliberately not
-offered, so a visitor's Pollen can never be spent on a model they did not
-choose.
+The visitor calls published agents with their own scoped key, so Pollen is
+spent only on agent runs they trigger. No paid-only model is offered.
+
+
+## The agents
+
+Each floor is run by a real, published Pollinations agent owned by this app's
+account. Opening an office calls that agent through
+`community/baimoyan2005/<agent>`; an agent does the shift's work and hands one
+decision to the owner. When the owner approves, revises or defers, that decision
+is passed into the agent's next shift — the work changes accordingly.
+
+| Floor | Company | Agent model |
+|---|---|---|
+| 1 | Ledger & Lark | `community/baimoyan2005/toa-ledger-auditor` |
+| 2 | Northwind Outreach | `community/baimoyan2005/toa-outreach-scout` |
+| 3 | Moth Design Co. | `community/baimoyan2005/toa-design-critic` |
+| 4 | Quiet Research | `community/baimoyan2005/toa-research-analyst` |
+| 5 | Tiny Systems | `community/baimoyan2005/toa-systems-engineer` |
+| 6 | Hearth Copy | `community/baimoyan2005/toa-content-editor` |
+| 7 | Signal & Noise | `community/baimoyan2005/toa-market-scout` |
+| 8 | The Last Mile | `community/baimoyan2005/toa-logistics-planner` |
+
+Agents are text-only and private; visitors call them with their own scoped
+key from `<polli-connect>`, so the model and tool calls spend the visitor's
+Pollen, not the app's.
 
 ## Billing — Pollinations Pay
 
